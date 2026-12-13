@@ -9,6 +9,7 @@ The project applies object-oriented programming (OOP) to organise the software i
 The project was eventually tested on the test system, which includes the fan and actual sensors, while it was developed in the small-scaled system with simulated sensors. 
 
 Test system
+
 <img width="517" height="589" alt="image" src="https://github.com/user-attachments/assets/0e50ccf6-4e48-4366-a6c7-d4f9ed30daaf" />
 
 Small-scaled simulated system
