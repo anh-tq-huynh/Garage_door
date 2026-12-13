@@ -34,7 +34,11 @@ The controller manages the garage door through different operating states, coord
 
 EEPROM is used to store relevant system information, enabling the controller to restore the previous door state after a power interruption. MQTT communication provides remote control functionality in addition to local operation.
 
-View [Project Documentation](https://github.com/anh-tq-huynh/Garage_door/blob/main/Garage_Door_Project_Documentation.pdf) for software implementation diagram and advanced features.
+<img width="449" height="580" alt="image" src="https://github.com/user-attachments/assets/27b79307-c889-4486-9c1b-00e769439df5" />
+Software implementation diagram 
+
+View [Project Documentation](https://github.com/anh-tq-huynh/Garage_door/blob/main/Garage_Door_Project_Documentation.pdf) for software implementation diagram in better quality and advanced features.
+
 
 ## What We Implemented
 
