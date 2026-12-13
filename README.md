@@ -6,15 +6,8 @@ The Garage Door Controller is an embedded systems project developed using C++ an
 
 The project applies object-oriented programming (OOP) to organise the software into modular components. It also uses EEPROM to store system information, allowing the controller to recover its state after a power interruption.
 
-The project was eventually tested on the test system, which includes the fan and actual sensors, while it was developed in the small-scaled system with simulated sensors. 
-
-Test system
-
-<img width="517" height="589" alt="image" src="https://github.com/user-attachments/assets/0e50ccf6-4e48-4366-a6c7-d4f9ed30daaf" />
-
-Small-scaled simulated system
-<img width="848" height="521" alt="image" src="https://github.com/user-attachments/assets/371f5bc0-cd28-4c9c-926d-01c210e39bbc" />
-
+The project's components can be seen in the following image:
+<img width="611" height="412" alt="image" src="https://github.com/user-attachments/assets/82016379-5b7d-4363-bbf2-5c14c659e2cb" />
 
 
 ## Technologies
